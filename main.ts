@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const ENTRY = `ONE PACK, UPGRADED: MISO-BUTTER CHICKEN RAMEN
 Broth boost: 1 tbsp white miso, 1 tbsp butter, 1 tsp soy sauce, 1/2 tsp sugar, 1 garlic clove, grated.
 Protein: 1 chicken thigh, sliced thin.
-Vegetables: 2 spring onions, sliced; a handful of spinach.
+Vegetables: 2 spring onions, sliced; 30 g spinach.
 Egg: 1 egg, jammy.
 Toppings: chilli oil, sesame seeds.
 Cook: simmer 400 ml water with the seasoning sachet, miso and garlic 2 minutes on medium heat. Add the noodles, cook 3 minutes, then the chicken and spinach for the last 2 minutes until the chicken is white through. Meanwhile boil the egg 6.5 minutes, cool in cold water, halve. Pour into a bowl, top with the egg, spring onions, butter, chilli oil and sesame. Eat at once.
